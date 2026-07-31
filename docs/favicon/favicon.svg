@@ -1,0 +1,16 @@
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16.000000" height="16.000000" fill="none" customFrame="#000000">
+	<defs>
+		<linearGradient id="paint_linear_33" x1="-7.54298115" x2="25.6267624" y1="4.1691103" y2="10.7901163" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(184,118,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(255,153,229)" offset="0.550000012" stop-opacity="1" />
+			<stop stop-color="rgb(255,132,49)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<radialGradient id="paint_radial_18" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-8.88889,0,0,-8.88889,8.88889,8.88889)">
+			<stop stop-color="rgb(255,187,18)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(255,255,0)" offset="1" stop-opacity="1" />
+		</radialGradient>
+	</defs>
+	<rect id="favicon" width="16.000000" height="16.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+	<path id="Star Logo" d="M8.88889 0L10.4602 7.31754L17.7778 8.88889L10.4602 10.4602L8.88889 17.7778L7.31754 10.4602L0 8.88889L7.31754 7.31754L8.88889 0Z" fill="url(#paint_linear_33)" fill-rule="evenodd" transform="matrix(0.483741,-0.875211,0.875211,0.483741,-4.07957,11.4797)" />
+	<path id="Star Logo" d="M8.88889 0L10.4602 7.31754L17.7778 8.88889L10.4602 10.4602L8.88889 17.7778L7.31754 10.4602L0 8.88889L7.31754 7.31754L8.88889 0Z" fill="url(#paint_radial_18)" fill-opacity="0.200000003" fill-rule="evenodd" transform="matrix(0.483741,-0.875211,0.875211,0.483741,-4.07957,11.4797)" />
+</svg>
