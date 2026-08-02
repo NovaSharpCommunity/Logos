@@ -33,3 +33,9 @@ Copyright (c) 2026 NovaSharpCommunity.
 All the files in `/docs`of this repository are licensed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license - see the [LICENSE](./LICENSE) file for details.
 
 This license covers copyright in the artwork only. It does not grant any right to use "NovaSharp", the logo, or the wordmark as a trademark, trade name, domain name, package name, or product name. All trademark use must comply with [TRADEMARKS.md](./TRADEMARKS.md).
+
+## Credits
+
+The NovaSharp logo uses **[JetBrains Mono](https://www.jetbrains.com/lp/mono/)** as its typeface.
+
+JetBrains Mono is &copy; 2020 The JetBrains Mono Project Authors, licensed under the SIL Open Font License 1.1.
