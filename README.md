@@ -12,7 +12,7 @@ There are three types of logos in this repository:
 
 Each type provides logos in different formats, including SVG, PNG, and WEBP.
 
-Favicons are available in multiple sizes, including 16x16, 32x32 and 64x64.
+Favicons are available in multiple sizes, including 16x16, 32x32, 64x64, 96x96 and 128x128.
 
 ## Deployment
 
